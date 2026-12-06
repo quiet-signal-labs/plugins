@@ -1,0 +1,9 @@
+{
+  "name": "quiet-signal-labs",
+  "description": "Free Claude plugins from Quiet Signal Labs: the ones shown in our videos.",
+  "owner": {
+    "name": "Quiet Signal Labs",
+    "url": "https://quietsignallabs.com"
+  },
+  "plugins": []
+}
